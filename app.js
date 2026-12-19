@@ -37,7 +37,7 @@ function removeElements(numbers, removeFn) {
   for (let i = 0; i < numbers.length; i++) {
     const current = numbers[i];
 
-    if (removeFn(current) === false) {
+    if (!removeFn(current)) {
       result.push(current);
     }
   }
