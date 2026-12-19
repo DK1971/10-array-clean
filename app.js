@@ -43,7 +43,3 @@ function removeElements(numbers, removeFn) {
   }
   return result;
 }
-
-const filtered = removeElements(numsArr, shouldRemove);
-console.log(filtered); // [2, 4, 9]
-console.log(numsArr); // [2, 4, 9, 11, 17, 20]
